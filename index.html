@@ -1,0 +1,966 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Khushboo Kewat — Backend &amp; Data Engineer Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio of Khushboo Kewat — Backend Data Engineer specializing in Python, PySpark, AWS Serverless Data Pipelines, Medallion Architectures (Bronze-Silver-Gold), and REST APIs."
+  />
+  <meta property="og:title" content="Khushboo Kewat — Backend &amp; Data Engineer" />
+  <meta
+    property="og:description"
+    content="8 months of hands-on experience building automated AWS &amp; PySpark data pipelines, backend APIs, and full-stack AI/ML platforms."
+  />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="top">
+    <nav class="nav-container" aria-label="Primary navigation">
+      <a href="#top" class="brand">
+        <span class="brand-badge">KK</span>
+        <span class="brand-stack">
+          <span class="brand-text">Khushboo Kewat</span>
+          <span class="brand-sub">Backend &amp; Data Engineer</span>
+        </span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-menu" id="navMenu">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#architecture">Architecture</a></li>
+          <li><a href="#api-explorer">API Design</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button class="kbd-btn" id="openCmdPalette" type="button" title="Quick Navigation (Ctrl+K)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <span>Quick Jump</span>
+            <kbd>Ctrl+K</kbd>
+          </button>
+
+          <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle light or dark theme" title="Toggle theme">
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+
+          <button class="btn btn-outline btn-sm" id="openShareModalNav" type="button">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="15" height="15">
+              <circle cx="18" cy="5" r="3"></circle>
+              <circle cx="6" cy="12" r="3"></circle>
+              <circle cx="18" cy="19" r="3"></circle>
+              <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+              <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+            </svg>
+            Share
+          </button>
+
+          <a class="btn btn-primary btn-sm" href="./assets/Khushboo_Kewat_Resume.pdf" download="Khushboo_Kewat_Resume.pdf">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="15" height="15">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            Resume PDF
+          </a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="pulse-dot"></span>
+            <span>Open to Backend &amp; Data Engineering Roles &bull; Mumbai, India</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I&rsquo;m <span class="gradient-text">Khushboo Kewat</span>.<br />
+            I engineer scalable data pipelines &amp; backend APIs.
+          </h1>
+
+          <p class="hero-subtitle">
+            Backend Data Engineer with <strong>8 months of industry experience</strong> at <strong>Sapio Analytics</strong>
+            across data engineering, analytics, and QA. I build automated local &amp; AWS serverless ETL workflows,
+            Bronze-to-Silver-to-Gold intelligence platforms, and production REST APIs.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              Explore Projects
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#architecture" class="btn btn-secondary">
+              Inspect AWS Pipeline
+            </a>
+            <a href="./assets/Khushboo_Kewat_Resume.pdf" target="_blank" rel="noopener" class="btn btn-outline">
+              View Resume
+            </a>
+            <button type="button" class="btn btn-outline" id="openShareModalHero">
+              Share Portfolio
+            </button>
+          </div>
+
+          <div class="social-strip">
+            <a href="https://github.com/Khushboo1234-kewat" target="_blank" rel="noopener" class="social-chip">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
+                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+              </svg>
+              GitHub &bull; 11 Repos
+            </a>
+            <a href="https://www.linkedin.com/in/khushboo-kewat-91h" target="_blank" rel="noopener" class="social-chip">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
+                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+              </svg>
+              LinkedIn
+            </a>
+            <button type="button" class="social-chip copy-mini-chip" data-copy="kewatkhushboo790@gmail.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              kewatkhushboo790@gmail.com
+            </button>
+          </div>
+        </div>
+
+        <!-- Interactive Engineering Workbench -->
+        <aside class="hero-card" aria-label="Interactive Engineering Workbench">
+          <div class="terminal-bar">
+            <div class="terminal-dots">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="workbench-tabs" role="tablist" aria-label="Workbench views">
+              <button class="wb-tab active" type="button" data-wb="profile" role="tab" aria-selected="true">profile.json</button>
+              <button class="wb-tab" type="button" data-wb="dag" role="tab" aria-selected="false">pipeline_dag.py</button>
+              <button class="wb-tab" type="button" data-wb="run" role="tab" aria-selected="false">live_run.log</button>
+            </div>
+          </div>
+
+          <div class="snapshot-body">
+            <div class="snapshot-header">
+              <div class="monogram-avatar" aria-hidden="true">
+                <span>KK</span>
+                <span class="verified-dot" title="Verified Profile"></span>
+              </div>
+              <div>
+                <div class="snapshot-name">Khushboo Kewat</div>
+                <div class="snapshot-role">Backend Data Engineer &bull; B.Tech Computer Tech (2027)</div>
+              </div>
+            </div>
+
+            <div class="metrics-grid">
+              <div class="metric-box">
+                <span class="metric-value">8 Mo</span>
+                <span class="metric-label">Industry Exp.</span>
+              </div>
+              <div class="metric-box">
+                <span class="metric-value">7.78</span>
+                <span class="metric-label">B.Tech CGPA</span>
+              </div>
+              <div class="metric-box">
+                <span class="metric-value">5 Layers</span>
+                <span class="metric-label">Medallion ETL</span>
+              </div>
+            </div>
+
+            <!-- Tab 1: Profile JSON -->
+            <div class="wb-panel active" id="wb-profile">
+              <div class="code-preview">
+                <div class="code-line"><span class="c-key">"platform"</span>: <span class="c-str">"UIIE / Central Intelligence"</span>,</div>
+                <div class="code-line"><span class="c-key">"orchestration"</span>: [<span class="c-str">"AWS Step Functions"</span>, <span class="c-str">"Airflow"</span>],</div>
+                <div class="code-line"><span class="c-key">"compute"</span>: [<span class="c-str">"PySpark"</span>, <span class="c-str">"AWS Glue"</span>, <span class="c-str">"Lambda"</span>],</div>
+                <div class="code-line"><span class="c-key">"storage_state"</span>: [<span class="c-str">"Amazon S3"</span>, <span class="c-str">"DynamoDB"</span>, <span class="c-str">"Athena"</span>],</div>
+                <div class="code-line"><span class="c-key">"apis"</span>: [<span class="c-str">"Flask"</span>, <span class="c-str">"Django"</span>, <span class="c-str">"FastAPI"</span>, <span class="c-str">"Node.js"</span>],</div>
+                <div class="code-line"><span class="c-key">"gold_datasets"</span>: [<span class="c-str">"person_360"</span>, <span class="c-str">"household_360"</span>, <span class="c-str">"location_360"</span>]</div>
+              </div>
+            </div>
+
+            <!-- Tab 2: Pipeline DAG snippet -->
+            <div class="wb-panel" id="wb-dag">
+              <div class="code-preview">
+                <div class="code-line"><span class="c-cm"># UIIE Medallion Flow (Local Airflow &amp; AWS Step Functions)</span></div>
+                <div class="code-line"><span class="c-kw">flow</span> = (</div>
+                <div class="code-line">  ingest_raw_to_bronze(source=<span class="c-str">"saksham_s3"</span>)</div>
+                <div class="code-line">  &gt;&gt; stage_quality_checks(nulls=<span class="c-str">"impute"</span>, outliers=<span class="c-str">"flag"</span>)</div>
+                <div class="code-line">  &gt;&gt; resolve_canonical_entities(keys=[<span class="c-str">"person"</span>, <span class="c-str">"household"</span>])</div>
+                <div class="code-line">  &gt;&gt; enrich_silver_intelligence(state=<span class="c-str">"dynamodb"</span>)</div>
+                <div class="code-line">  &gt;&gt; publish_gold_360(validate=<span class="c-str">"athena"</span>)</div>
+                <div class="code-line">)</div>
+              </div>
+            </div>
+
+            <!-- Tab 3: Simulated Pipeline Run -->
+            <div class="wb-panel" id="wb-run">
+              <div class="run-toolbar">
+                <span class="run-badge">Interactive Architecture Demo</span>
+                <button type="button" class="btn btn-primary btn-xs" id="simulateRunBtn">Run Pipeline</button>
+              </div>
+              <div class="code-preview run-log" id="runLogOutput">
+                <div class="code-line"><span class="c-cm">Click "Run Pipeline" to watch Bronze &rarr; Silver &rarr; Gold stages execute...</span></div>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Core Capabilities Strip -->
+    <section class="highlights-strip">
+      <div class="container highlights-grid">
+        <div class="highlight-pill">
+          <span class="hl-num">01</span>
+          <div>
+            <strong>Serverless &amp; Local ETL</strong>
+            <span>AWS S3, Glue, Lambda, Step Functions, DynamoDB, Athena + Airflow &amp; Docker</span>
+          </div>
+        </div>
+        <div class="highlight-pill">
+          <span class="hl-num">02</span>
+          <div>
+            <strong>Entity Resolution &amp; 360 Data</strong>
+            <span>Deduplication, canonical matching &amp; Bronze-to-Silver-to-Gold publishing</span>
+          </div>
+        </div>
+        <div class="highlight-pill">
+          <span class="hl-num">03</span>
+          <div>
+            <strong>Production Backend APIs</strong>
+            <span>Flask, Django REST, FastAPI &amp; Node.js APIs serving client apps &amp; AI Calling</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Flagship Architecture Showcase -->
+    <section class="section reveal" id="architecture">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Flagship Data Architecture</span>
+          <h2 class="section-title">UIIE / Central Intelligence Data Platform</h2>
+          <p class="section-desc">
+            End-to-end multi-stage data platform built at Sapio Analytics, transforming raw multi-source inputs
+            (including Saksham data) into unified <code>person_360</code>, <code>household_360</code>, and
+            <code>location_360</code> intelligence datasets.
+          </p>
+        </div>
+
+        <div class="pipeline-interactive">
+          <!-- Animated SVG Architecture Flow -->
+          <div class="arch-visual" aria-hidden="true">
+            <svg viewBox="0 0 960 92" class="arch-svg" preserveAspectRatio="xMidYMid meet">
+              <defs>
+                <linearGradient id="pipeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#22d3ee" />
+                  <stop offset="100%" stop-color="#34d399" />
+                </linearGradient>
+              </defs>
+              <line x1="70" y1="46" x2="890" y2="46" stroke="rgba(148,163,184,0.22)" stroke-width="3" stroke-dasharray="6 6" />
+              <line x1="70" y1="46" x2="890" y2="46" stroke="url(#pipeGrad)" stroke-width="3" class="arch-flow-line" />
+              <circle r="5" fill="#22d3ee" class="data-packet p1"><animateMotion dur="3.6s" repeatCount="indefinite" path="M 70 46 L 890 46" /></circle>
+              <circle r="5" fill="#34d399" class="data-packet p2"><animateMotion dur="3.6s" begin="1.8s" repeatCount="indefinite" path="M 70 46 L 890 46" /></circle>
+              <g class="svg-nodes">
+                <circle cx="95" cy="46" r="16" class="svg-node-ring" />
+                <text x="95" y="50" text-anchor="middle">S3</text>
+                <circle cx="285" cy="46" r="16" class="svg-node-ring" />
+                <text x="285" y="50" text-anchor="middle">λ</text>
+                <circle cx="480" cy="46" r="16" class="svg-node-ring" />
+                <text x="480" y="50" text-anchor="middle">Glue</text>
+                <circle cx="675" cy="46" r="16" class="svg-node-ring" />
+                <text x="675" y="50" text-anchor="middle">SFN</text>
+                <circle cx="865" cy="46" r="16" class="svg-node-ring" />
+                <text x="865" y="50" text-anchor="middle">360</text>
+              </g>
+            </svg>
+          </div>
+
+          <div class="pipeline-stages" role="tablist" aria-label="Pipeline stages">
+            <button class="stage-node active" type="button" data-stage="ingest" role="tab" aria-selected="true">
+              <span class="stage-step">STAGE 01</span>
+              <span class="stage-name">Raw &rarr; Bronze</span>
+              <span class="stage-tag">S3 &bull; EventBridge &bull; DDB</span>
+            </button>
+
+            <button class="stage-node" type="button" data-stage="staging" role="tab" aria-selected="false">
+              <span class="stage-step">STAGE 02</span>
+              <span class="stage-name">Staging &amp; Prep</span>
+              <span class="stage-tag">Lambda &bull; PySpark &bull; Docker</span>
+            </button>
+
+            <button class="stage-node" type="button" data-stage="dedup" role="tab" aria-selected="false">
+              <span class="stage-step">STAGE 03</span>
+              <span class="stage-name">Entity Resolution</span>
+              <span class="stage-tag">Glue &bull; Canonical Matching</span>
+            </button>
+
+            <button class="stage-node" type="button" data-stage="silver" role="tab" aria-selected="false">
+              <span class="stage-step">STAGE 04</span>
+              <span class="stage-name">Silver Enrichment</span>
+              <span class="stage-tag">Step Functions &bull; CloudWatch</span>
+            </button>
+
+            <button class="stage-node" type="button" data-stage="gold" role="tab" aria-selected="false">
+              <span class="stage-step">STAGE 05</span>
+              <span class="stage-name">Gold 360 &amp; APIs</span>
+              <span class="stage-tag">Athena &bull; Client &amp; AI Calling</span>
+            </button>
+          </div>
+
+          <div class="pipeline-detail-card" id="pipelineDetailCard">
+            <!-- Populated dynamically by script.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive API Contract Explorer -->
+    <section class="section reveal" id="api-explorer">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Backend Engineering</span>
+          <h2 class="section-title">Data Serving &amp; AI Calling API Explorer</h2>
+          <p class="section-desc">
+            Interactive architectural preview illustrating how Gold 360 datasets and pipeline triggers are exposed
+            via REST APIs to client-side applications and AI Calling services.
+          </p>
+        </div>
+
+        <div class="api-explorer-box">
+          <div class="api-sidebar">
+            <div class="api-sidebar-label">Endpoints (Illustrative Schema)</div>
+            <button class="api-ep-btn active" type="button" data-ep="person">
+              <span class="method get">GET</span>
+              <span>/v1/intelligence/person-360</span>
+            </button>
+            <button class="api-ep-btn" type="button" data-ep="household">
+              <span class="method get">GET</span>
+              <span>/v1/intelligence/household-360</span>
+            </button>
+            <button class="api-ep-btn" type="button" data-ep="trigger">
+              <span class="method post">POST</span>
+              <span>/v1/pipelines/aws-glue/trigger</span>
+            </button>
+            <button class="api-ep-btn" type="button" data-ep="aicall">
+              <span class="method get">GET</span>
+              <span>/v1/ai-calling/context</span>
+            </button>
+          </div>
+
+          <div class="api-console">
+            <div class="api-console-bar">
+              <div class="api-url-pill" id="apiUrlBar">GET https://api.uiie-platform.internal/v1/intelligence/person-360?id=CAN-88412</div>
+              <div class="api-console-actions">
+                <span class="status-200" id="apiStatusPill">200 OK &bull; 38ms</span>
+                <button class="btn btn-primary btn-xs" id="sendApiRequestBtn" type="button">Send Request</button>
+              </div>
+            </div>
+            <pre class="api-json-output" id="apiJsonOutput"></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work Experience -->
+    <section class="section reveal" id="experience">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Industry Track Record</span>
+          <h2 class="section-title">Sapio Analytics &mdash; 8 Months Progression</h2>
+          <p class="section-desc">
+            Grew across three consecutive roles in data analytics, software QA/UAT, and backend data engineering—delivering
+            reliable pipelines, APIs, and technical architecture documentation.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <span class="role-badge role-badge-primary">Backend Data Engineer &mdash; Intern</span>
+                  <h3>Sapio Analytics</h3>
+                </div>
+                <span class="duration-pill">5 Months</span>
+              </div>
+              <ul class="timeline-list">
+                <li>Created multiple backend APIs for the data platform serving client-side products and <strong>AI Calling</strong> workflows.</li>
+                <li>Prepared technical &amp; architecture documentation for the data pipeline, including architecture and data flow diagrams.</li>
+                <li>Built automated end-to-end pipelines locally using <strong>Python, PySpark, Apache Airflow, and Docker</strong> for ingestion, transformation, and orchestration.</li>
+                <li>Built automated AWS cloud pipelines using <strong>S3, Lambda, EventBridge, Step Functions, and AWS Glue (PySpark)</strong>, with <strong>DynamoDB</strong> for trigger/state tracking and <strong>Athena</strong> for querying &amp; validation.</li>
+                <li>Contributed to Bronze, Staging, Silver preprocessing, deduplication, canonical entity resolution, enrichment, intelligence processing, and Gold publishing workflows.</li>
+                <li>Handled data-quality preparation (null handling, normalization, outliers, entity matching) supporting person, household, and location intelligence outputs.</li>
+              </ul>
+              <div class="tag-row">
+                <span>Python</span><span>PySpark</span><span>AWS Glue</span><span>Step Functions</span><span>Lambda</span><span>S3</span><span>DynamoDB</span><span>Athena</span><span>Airflow</span><span>Docker</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <span class="role-badge">Software Tester &mdash; Intern</span>
+                  <h3>Sapio Analytics</h3>
+                </div>
+                <span class="duration-pill">1 Month</span>
+              </div>
+              <ul class="timeline-list">
+                <li>Performed end-to-end Software Testing and <strong>User Acceptance Testing (UAT)</strong> for both web and mobile applications.</li>
+                <li>Conducted functional, UI, and backend testing to verify application behavior, data accuracy, API responses, and system performance.</li>
+                <li>Worked closely with the development team to identify, document, debug, and resolve issues ensuring release quality.</li>
+              </ul>
+              <div class="tag-row">
+                <span>End-to-End QA</span><span>UAT</span><span>API Testing</span><span>Postman</span><span>Web &amp; Mobile</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <span class="role-badge">Data Analytics &mdash; Intern</span>
+                  <h3>Sapio Analytics</h3>
+                </div>
+                <span class="duration-pill">2 Months</span>
+              </div>
+              <ul class="timeline-list">
+                <li>Analyzed and processed data from multiple sources using <strong>Python, Scripts, and Google Colab</strong> to identify trends and generate business insights.</li>
+                <li>Created structured <strong>Data Catalog sheets</strong>, performed data exploration, and supported data validation activities.</li>
+                <li>Developed analytical dashboards and graphical visualizations, and explored machine learning models to support data-driven decisions.</li>
+              </ul>
+              <div class="tag-row">
+                <span>Python</span><span>Google Colab</span><span>Data Cataloging</span><span>EDA</span><span>Visualizations</span><span>ML Exploration</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects (Balanced 3x2 Grid) -->
+    <section class="section reveal" id="projects">
+      <div class="container">
+        <div class="section-header section-header-row">
+          <div>
+            <span class="section-kicker">Selected Engineering Work</span>
+            <h2 class="section-title">Featured Projects</h2>
+            <p class="section-desc">
+              Production cloud ETL architectures, MLOps platforms, full-stack systems, and GenAI builds.
+            </p>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Filter projects by category">
+            <button class="filter-btn active" type="button" data-filter="all">All (6)</button>
+            <button class="filter-btn" type="button" data-filter="data">Data Engineering</button>
+            <button class="filter-btn" type="button" data-filter="ai">AI &amp; ML</button>
+            <button class="filter-btn" type="button" data-filter="fullstack">Full-Stack</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- 1 -->
+          <article class="project-card project-accent" data-category="data">
+            <div class="project-top">
+              <span class="project-badge">Flagship Platform</span>
+              <span class="project-year">Sapio Analytics</span>
+            </div>
+            <h3>UIIE / Central Intelligence Platform</h3>
+            <p>
+              Multi-stage Raw &rarr; Bronze &rarr; Staging &rarr; Entity Resolution &rarr; Silver &rarr; Gold 360 platform
+              producing <code>person_360</code>, <code>household_360</code>, <code>location_360</code>, membership, and explainability datasets.
+            </p>
+            <div class="tag-row">
+              <span>AWS Glue</span><span>PySpark</span><span>Step Functions</span><span>DynamoDB</span><span>Athena</span>
+            </div>
+            <div class="project-links">
+              <a href="#architecture" class="link-btn link-primary">Inspect Architecture &rarr;</a>
+              <button type="button" class="link-btn case-study-btn" data-case="uiie">Case Study</button>
+            </div>
+          </article>
+
+          <!-- 2 -->
+          <article class="project-card" data-category="ai fullstack">
+            <div class="project-top">
+              <span class="project-badge badge-live">Live on Vercel</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3>AutoInsight ML Engine v3.0</h3>
+            <p>
+              No-code MLOps platform: upload datasets, auto-detect learning tasks, auto-engineer features,
+              tune hyperparameters with Optuna, and deploy explainable models.
+            </p>
+            <div class="tag-row">
+              <span>FastAPI</span><span>React 18</span><span>MongoDB</span><span>Optuna</span><span>scikit-learn</span>
+            </div>
+            <div class="project-links">
+              <a href="https://auto-insight-ml.vercel.app" target="_blank" rel="noopener" class="link-btn link-primary">Live Demo &#8599;</a>
+              <a href="https://github.com/Khushboo1234-kewat/AutoInsight_ML" target="_blank" rel="noopener" class="link-btn">GitHub</a>
+              <button type="button" class="link-btn case-study-btn" data-case="autoinsight">Details</button>
+            </div>
+          </article>
+
+          <!-- 3 -->
+          <article class="project-card" data-category="fullstack">
+            <div class="project-top">
+              <span class="project-badge badge-live">Live on GitHub Pages</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3>Field Force Management System</h3>
+            <p>
+              Full-stack task &amp; visit management platform featuring 5-tier Role-Based Access Control (Admin,
+              Regional Manager, Team Lead, Field Agent, Auditor) and live analytics.
+            </p>
+            <div class="tag-row">
+              <span>Django REST</span><span>React</span><span>TypeScript</span><span>RBAC</span><span>Analytics</span>
+            </div>
+            <div class="project-links">
+              <a href="https://khushboo1234-kewat.github.io/field-force-management-system/" target="_blank" rel="noopener" class="link-btn link-primary">Live Demo &#8599;</a>
+              <a href="https://github.com/Khushboo1234-kewat/field-force-management-system" target="_blank" rel="noopener" class="link-btn">GitHub</a>
+              <button type="button" class="link-btn case-study-btn" data-case="fieldforce">Details</button>
+            </div>
+          </article>
+
+          <!-- 4 -->
+          <article class="project-card" data-category="ai fullstack">
+            <div class="project-top">
+              <span class="project-badge">5 &#9733; on GitHub</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3>Nyaya Shield (LegalBot)</h3>
+            <p>
+              AI legal assistant chatbot simplifying Indian laws (IPC, CrPC, IT Act) into plain-language guidance
+              using NLP, Flask, PostgreSQL, and JWT authentication.
+            </p>
+            <div class="tag-row">
+              <span>Python</span><span>Flask</span><span>NLP</span><span>PostgreSQL</span><span>JWT</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Khushboo1234-kewat/Nyaya_Shield-legal-bot" target="_blank" rel="noopener" class="link-btn link-primary">GitHub Repo &#8599;</a>
+              <button type="button" class="link-btn case-study-btn" data-case="nyaya">Details</button>
+            </div>
+          </article>
+
+          <!-- 5 -->
+          <article class="project-card" data-category="data">
+            <div class="project-top">
+              <span class="project-badge">Data Engineering</span>
+              <span class="project-year">GitHub</span>
+            </div>
+            <h3>YouTube Trending Data Pipeline</h3>
+            <p>
+              Automated Python ETL workflow built to extract, clean, transform, and structure trending YouTube
+              video datasets for downstream analytics and trend tracking.
+            </p>
+            <div class="tag-row">
+              <span>Python</span><span>ETL</span><span>Data Processing</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Khushboo1234-kewat/youtube-trending-pipeline" target="_blank" rel="noopener" class="link-btn link-primary">GitHub Repo &#8599;</a>
+            </div>
+          </article>
+
+          <!-- 6 -->
+          <article class="project-card" data-category="ai">
+            <div class="project-top">
+              <span class="project-badge">Generative AI</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3>Criminal Face Generator</h3>
+            <p>
+              Generative AI application creating synthetic facial composites from text prompts using Stable Diffusion,
+              supporting attribute controls like aging, emotions, and accessories.
+            </p>
+            <div class="tag-row">
+              <span>Python</span><span>PyTorch</span><span>Diffusers</span><span>Stable Diffusion</span><span>Gradio</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Khushboo1234-kewat/criminal-face-generator" target="_blank" rel="noopener" class="link-btn link-primary">GitHub Repo &#8599;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills -->
+    <section class="section reveal" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Technical Toolkit</span>
+          <h2 class="section-title">Skills &amp; Technologies</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3>Cloud &amp; Data Engineering (AWS)</h3>
+            <div class="skill-pills">
+              <span>AWS Lambda</span><span>AWS Glue</span><span>Amazon S3</span><span>DynamoDB</span>
+              <span>Step Functions</span><span>EventBridge</span><span>Athena</span><span>CloudWatch</span>
+              <span>PySpark</span><span>Apache Airflow</span><span>Terraform</span><span>Docker</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <h3>Programming &amp; Backend</h3>
+            <div class="skill-pills">
+              <span>Python</span><span>SQL</span><span>Java</span><span>R</span>
+              <span>Flask APIs</span><span>Django</span><span>FastAPI</span><span>Node.js</span>
+              <span>REST APIs</span><span>PHP</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <h3>Web &amp; Frontend</h3>
+            <div class="skill-pills">
+              <span>React</span><span>JavaScript</span><span>TypeScript</span>
+              <span>HTML5</span><span>CSS3</span><span>Streamlit</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <h3>Databases &amp; API Tooling</h3>
+            <div class="skill-pills">
+              <span>MySQL</span><span>MongoDB</span><span>PostgreSQL</span>
+              <span>DBMS</span><span>DBeaver</span><span>Postman</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <h3>AI / ML &amp; Prompt Engineering</h3>
+            <div class="skill-pills">
+              <span>Machine Learning</span><span>Deep Learning</span><span>AI Prompt Engineering</span>
+              <span>NLP</span><span>scikit-learn</span><span>PyTorch</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <h3>DevOps, Testing &amp; Core CS</h3>
+            <div class="skill-pills">
+              <span>Git</span><span>GitHub</span><span>GitLab</span><span>Docker</span>
+              <span>DSA</span><span>OOAD</span><span>SEAM</span><span>Computer Networks</span>
+              <span>Socket Networking</span><span>Architecture Documentation</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Certifications -->
+    <section class="section reveal" id="education">
+      <div class="container two-col-grid">
+        <div class="panel-card">
+          <span class="section-kicker">Academic Background</span>
+          <h2 class="panel-title">Education</h2>
+          <div class="edu-list">
+            <div class="edu-item">
+              <div class="edu-top">
+                <h3>Ratan Tata Maharashtra State Skills University, Kharghar</h3>
+                <span class="edu-year">2023 &ndash; 2027</span>
+              </div>
+              <p>B.Tech, Computer Technology &bull; <strong>CGPA: 7.78</strong></p>
+            </div>
+            <div class="edu-item">
+              <div class="edu-top">
+                <h3>D.G. Ruparel College</h3>
+                <span class="edu-year">2022 &ndash; 2023</span>
+              </div>
+              <p>HSC (PCM, Bifocal CS) &bull; <strong>58%</strong></p>
+            </div>
+            <div class="edu-item">
+              <div class="edu-top">
+                <h3>Shri Dayanand School</h3>
+                <span class="edu-year">2020 &ndash; 2021</span>
+              </div>
+              <p>SSC &bull; <strong>92%</strong></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel-card">
+          <span class="section-kicker">Credentials</span>
+          <h2 class="panel-title">Certifications &amp; Languages</h2>
+          <div class="cert-list">
+            <div class="cert-item">
+              <span class="cert-issuer">Cisco</span>
+              <span class="cert-name">Data Science</span>
+            </div>
+            <div class="cert-item">
+              <span class="cert-issuer">Certiport</span>
+              <span class="cert-name">Artificial Intelligence, Databases, HTML &amp; CSS</span>
+            </div>
+            <div class="cert-item">
+              <span class="cert-issuer">Skillsoft Percipio</span>
+              <span class="cert-name">Deep Learning</span>
+            </div>
+          </div>
+
+          <div class="lang-block">
+            <h4>Languages</h4>
+            <div class="skill-pills">
+              <span>English</span><span>Hindi</span><span>Marathi</span><span>German (A1)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- College & Capstone Projects -->
+    <section class="section reveal" id="capstone">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Academic &amp; Foundational Builds</span>
+          <h2 class="section-title">College Capstone Projects</h2>
+          <p class="section-desc">
+            Core university projects built across Python tooling, deep learning synthesis, and full-stack web engineering.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-badge">Capstone &bull; Python Tool</span>
+              <span class="project-year">College</span>
+            </div>
+            <h3>Error Message Decoder (EMD)</h3>
+            <p>
+              A Python tool that reads and explains programming error messages in simple language, helping beginners
+              understand bugs and fix them faster using logic handling and text analysis features.
+            </p>
+            <div class="tag-row">
+              <span>Python</span><span>Logic Handling</span><span>Text Analysis</span><span>Developer Tool</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-badge">Capstone &bull; Deep Learning</span>
+              <span class="project-year">College</span>
+            </div>
+            <h3>Text-to-Face Generator</h3>
+            <p>
+              A deep learning model that generates realistic human face images from text descriptions using CLIP for
+              text understanding and StyleGAN2 for facial synthesis—built with PyTorch and tested in Google Colab for
+              criminal sketching and creative design.
+            </p>
+            <div class="tag-row">
+              <span>PyTorch</span><span>CLIP</span><span>StyleGAN2</span><span>Google Colab</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Khushboo1234-kewat/Criminal_face_generator" target="_blank" rel="noopener" class="link-btn link-primary">GitHub Repo &#8599;</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-badge">Capstone &bull; Full-Stack</span>
+              <span class="project-year">College</span>
+            </div>
+            <h3>Online Tuition Website</h3>
+            <p>
+              A full-stack educational platform connecting students and tutors for virtual learning, featuring
+              login/signup authentication, course listings, feedback workflows, and real-time communication.
+            </p>
+            <div class="tag-row">
+              <span>HTML</span><span>CSS</span><span>Flask (Python)</span><span>SQL</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Share -->
+    <section class="section reveal" id="contact">
+      <div class="container">
+        <div class="contact-wrapper">
+          <div class="contact-info">
+            <span class="section-kicker">Get In Touch</span>
+            <h2 class="section-title">Let&rsquo;s Build Reliable Data Systems Together</h2>
+            <p class="section-desc">
+              Looking for a Backend or Data Engineer who bridges Python/PySpark pipelines, AWS automation,
+              and clean REST APIs? Reach out directly or share this portfolio with your team.
+            </p>
+
+            <div class="contact-cards">
+              <div class="contact-item">
+                <span class="contact-label">Email</span>
+                <div class="contact-value-row">
+                  <a href="mailto:kewatkhushboo790@gmail.com">kewatkhushboo790@gmail.com</a>
+                  <button class="copy-mini-btn" type="button" data-copy="kewatkhushboo790@gmail.com">Copy</button>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-label">Phone</span>
+                <div class="contact-value-row">
+                  <a href="tel:+919137596918">+91 9137596918</a>
+                  <button class="copy-mini-btn" type="button" data-copy="+91 9137596918">Copy</button>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-label">Location</span>
+                <span>Wadala, Mumbai, India</span>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-label">Links</span>
+                <div class="profile-links-row">
+                  <a href="https://github.com/Khushboo1234-kewat" target="_blank" rel="noopener">GitHub</a>
+                  <span>&bull;</span>
+                  <a href="https://www.linkedin.com/in/khushboo-kewat-91h" target="_blank" rel="noopener">LinkedIn</a>
+                  <span>&bull;</span>
+                  <a href="./assets/Khushboo_Kewat_Resume.pdf" download="Khushboo_Kewat_Resume.pdf">Resume PDF</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm">
+            <h3>Send a Quick Message</h3>
+            <label>
+              <span>Your Name</span>
+              <input type="text" name="name" placeholder="Recruiter / Hiring Manager" required />
+            </label>
+            <label>
+              <span>Your Email</span>
+              <input type="email" name="email" placeholder="name@company.com" required />
+            </label>
+            <label>
+              <span>Message</span>
+              <textarea name="message" rows="4" placeholder="Hi Khushboo, we'd love to discuss a Backend / Data Engineering role..." required></textarea>
+            </label>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">Open in Email Client</button>
+              <button type="button" class="btn btn-outline" id="openShareModalContact">Share Portfolio</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="yearNow"></span> Khushboo Kewat &bull; Backend &amp; Data Engineer</p>
+      <div class="footer-links">
+        <a href="https://github.com/Khushboo1234-kewat" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/khushboo-kewat-91h" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="./assets/Khushboo_Kewat_Resume.pdf" download="Khushboo_Kewat_Resume.pdf">Resume</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Case Study Modal -->
+  <div class="modal-backdrop" id="caseModal" hidden aria-hidden="true" role="dialog" aria-labelledby="caseModalTitle">
+    <div class="modal-card modal-wide">
+      <div class="modal-header">
+        <div>
+          <span class="section-kicker" id="caseModalKicker">Engineering Case Study</span>
+          <h3 id="caseModalTitle">Project Title</h3>
+        </div>
+        <button class="modal-close" id="closeCaseModal" type="button" aria-label="Close case study modal">&times;</button>
+      </div>
+      <div id="caseModalBody" class="case-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Command Palette (Ctrl+K) -->
+  <div class="modal-backdrop" id="cmdModal" hidden aria-hidden="true" role="dialog" aria-labelledby="cmdInput">
+    <div class="modal-card cmd-card">
+      <div class="cmd-search-row">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input id="cmdInput" type="text" placeholder="Type a command or jump to section (e.g. AWS, Resume, Projects, Share)..." autocomplete="off" />
+        <button class="modal-close" id="closeCmdModal" type="button" aria-label="Close palette">&times;</button>
+      </div>
+      <div class="cmd-list" id="cmdList"></div>
+    </div>
+  </div>
+
+  <!-- Share Portfolio Modal -->
+  <div class="modal-backdrop" id="shareModal" hidden aria-hidden="true" role="dialog" aria-labelledby="shareModalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="shareModalTitle">Share Khushboo&rsquo;s Portfolio</h3>
+        <button class="modal-close" id="closeShareModal" type="button" aria-label="Close modal">&times;</button>
+      </div>
+      <p class="modal-desc">
+        Copy the portfolio link or the ready-to-send introduction message whenever someone asks for your work portfolio.
+      </p>
+
+      <div class="share-field">
+        <label for="shareUrlInput">Portfolio URL</label>
+        <div class="share-input-row">
+          <input id="shareUrlInput" type="text" readonly />
+          <button class="btn btn-primary btn-sm" id="copyUrlBtn" type="button">Copy Link</button>
+        </div>
+      </div>
+
+      <div class="share-field">
+        <label for="sharePitchText">Ready-to-Share Intro Message (WhatsApp / LinkedIn / Email)</label>
+        <textarea id="sharePitchText" rows="6" readonly></textarea>
+        <div class="share-actions-row">
+          <button class="btn btn-secondary btn-sm" id="copyPitchBtn" type="button">Copy Message</button>
+          <a class="btn btn-outline btn-sm" id="shareWhatsAppLink" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="btn btn-outline btn-sm" id="shareLinkedInLink" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn btn-outline btn-sm" id="shareEmailLink">Email</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
